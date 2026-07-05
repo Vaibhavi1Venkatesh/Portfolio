@@ -191,12 +191,4 @@ https://linkedin.com/in/vaibhavi-madargaon
 
 https://github.com/Vaibhavi1Venkatesh
 
----
 
-
-
-No frameworks or build tools required.
-
----
-
-## ⭐ If you like this project, consider giving it a star!
